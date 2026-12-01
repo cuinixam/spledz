@@ -2,8 +2,8 @@ manifest:
   remotes:
     - name: zephyrproject-rtos
       url-base: https://github.com/zephyrproject-rtos
-    - name: cuinixam
-      url-base: https://github.com/cuinixam
+    - name: yanga-project
+      url-base: https://github.com/yanga-project
 
   projects:
     - name: zephyr
@@ -30,13 +30,13 @@ manifest:
         name-allowlist:
           - hal_espressif
 
-    - name: SPLed
-      remote: cuinixam
-      path: deps/spled
-      revision: e2f5dfd07187d340f586ed96f18b45225ff832e2
+    - name: spledy
+      remote: yanga-project
+      path: deps/spledy
+      revision: 47dd880b293520d3dbcbff464e4a2de97c0e13d7
 
   # `.` makes this repository the workspace root, so `west update` clones zephyr
-  # and spled into it instead of beside it. `west init -l` cannot produce this
+  # and spledy into it instead of beside it. `west init -l` cannot produce this
   # layout, because it always puts `.west` next to the manifest repo. The
   # workspace is configured directly instead (see README).
   self:

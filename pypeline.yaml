@@ -8,7 +8,7 @@ inputs:
   platform:
     type: string
     description: What to build it for (see the platforms below).
-    default: sim
+    default: esp32h2
 
 pipeline:
   install:
@@ -30,7 +30,7 @@ pipeline:
       module: pypeline.steps.env_setup_script
 
     # Creates the west workspace with this repository as its root, then clones
-    # zephyr, spled and the Espressif HAL into it. `west init -l` cannot produce
+    # zephyr, spledy and the Espressif HAL into it. `west init -l` cannot produce
     # this layout (it puts
     # `.west` one level up), so the workspace is configured directly.
     #
